@@ -1,0 +1,15 @@
+version: 2
+
+models:
+  - name: mart_titles_by_year
+    columns:
+      - name: release_year
+        tests: [not_null]
+  - name: mart_titles_by_country
+    columns:
+      - name: country
+        tests: [not_null]
+  - name: mart_content_summary
+    columns:
+      - name: content_type
+        tests: [unique, not_null]

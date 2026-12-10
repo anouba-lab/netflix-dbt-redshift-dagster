@@ -1,0 +1,21 @@
+# credentials
+profiles.yml
+.env
+*.pem
+
+# dbt
+target/
+dbt_packages/
+logs/
+
+# python / dagster
+dagster_venv/
+__pycache__/
+*.pyc
+.dagster/
+tmp*/
+
+dbt_venv/
+superset/
+venv/
+.venv/
